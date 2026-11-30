@@ -1,0 +1,5 @@
+input_file: data/employees_valid.csv
+
+output_file: data/employee_bonus.csv
+
+log_file: logs/pipeline.log

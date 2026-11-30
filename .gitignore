@@ -3,3 +3,19 @@ __pycache__/
 *.pyc
 .vscode/
 .ipynb_checkpoints/
+.env
+
+# Logs
+logs/*.log
+
+# Pytest
+.pytest_cache/
+
+# Python cache folders
+*/__pycache__/
+
+# Generated output files
+data/employee_bonus.csv
+
+#Practise Notebook that doesn't need to be tracked
+Notebook/
