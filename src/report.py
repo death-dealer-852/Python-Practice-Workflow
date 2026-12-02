@@ -1,4 +1,4 @@
-from exceptions import ReportGenerationError
+from src.exceptions import ReportGenerationError
 
 def generate_department_summary(df):
 

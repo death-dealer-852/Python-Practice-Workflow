@@ -1,4 +1,4 @@
-from exceptions import ValidationError
+from src.exceptions import ValidationError
 def validate_salary(df):
 
     invalid_rows = df[df["salary"] <= 0]

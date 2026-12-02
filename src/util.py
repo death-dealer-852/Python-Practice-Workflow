@@ -1,5 +1,5 @@
 import pandas as pd
-from exceptions import DataLoadError
+from src.exceptions import DataLoadError
 
 def add_numbers(a, b):
     return a + b
