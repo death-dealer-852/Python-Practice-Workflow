@@ -15,3 +15,7 @@ Features implemented:
 ## Local Development Notes
 
 This line was added from local machine.
+
+## Remote Development Notes
+
+This line was added from GitHub website.
