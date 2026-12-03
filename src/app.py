@@ -1,3 +1,4 @@
+import argparse
 from src.logger import setup_logger
 from src.config import load_config
 from src.util import read_employee_data
@@ -14,8 +15,35 @@ from src.exceptions import (
     TransformationError,
     ReportGenerationError
 )
+
+def get_arguments():
+    parser = argparse.ArgumentParser(
+        description="Employee ETL Pipeline"
+    )
+
+    parser.add_argument(
+        "--input",
+        help="Input employee CSV file"
+    )
+
+    parser.add_argument(
+        "--output",
+        help="Output employee CSV file"
+    )
+
+    return parser.parse_args()
+
 def run_pipeline():
     config = load_config()
+
+    args = get_arguments()
+
+    if args.input:
+        config["input_file"] = args.input
+
+    if args.output:
+        config["output_file"] = args.output
+        
     logging = setup_logger(
     config["log_file"]
     )
